@@ -4,9 +4,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-ML_2024/esame/
-ML_2025/esame/
-ML_2025/homework1/draft/
-ML_2025/homework2/draft/
-ML_2025/homework3/draft/
-ML_2025/homework4/draft/
+**/esame/
+**/draft/
+
