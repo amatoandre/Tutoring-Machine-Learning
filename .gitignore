@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+ML_2024/esame/
+ML_2024/homework1/draft/
+ML_2024/homework2/draft/
+ML_2024/homework3/draft/
+ML_2024/homework4/draft/
